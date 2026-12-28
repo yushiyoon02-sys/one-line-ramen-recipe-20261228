@@ -1,0 +1,1 @@
+console.log("Whisk 1 tbsp miso, 1 tsp sesame oil, garlic and ginger into 500ml simmering water, cook fresh ramen in it 2 minutes, top with a jammy egg, scallions and chili oil, and add cold soy milk for silk.");
